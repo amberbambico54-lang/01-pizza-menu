@@ -12,5 +12,3 @@ root.render(
     {/* <Challenge /> */}
   </React.StrictMode>
 );
-
-export default App;
